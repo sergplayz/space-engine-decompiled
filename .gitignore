@@ -1,0 +1,24 @@
+# --- never redistributed ------------------------------------------------
+# The game executable itself.
+spaceengine_re/bin/
+
+# Extracted proprietary game data: shaders, catalogs, scripts.
+spaceengine_re/shaders/
+spaceengine_re/catalogs_extracted/
+spaceengine_re/scripts_extracted/
+
+# Archive decryption key, kept local only.
+.pakkey
+spaceengine_re/.pakkey
+
+# --- local toolchain / intermediates ------------------------------------
+.tools/
+spaceengine_re/ghidra_proj/
+spaceengine_re/raw/
+spaceengine_re/logs/
+spaceengine_re/*.bak
+
+# --- OS noise -----------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
